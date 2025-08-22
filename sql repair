@@ -1,0 +1,12 @@
+CREATE TABLE `repairs` (
+  `id` INT(11) NOT NULL AUTO_INCREMENT,
+  `employee_code` VARCHAR(50) NOT NULL,
+  `requester_name` VARCHAR(100) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `department` VARCHAR(100) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `item_name` VARCHAR(255) COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `problem_description` TEXT COLLATE utf8mb4_unicode_ci DEFAULT NULL,
+  `request_date` DATETIME DEFAULT CURRENT_TIMESTAMP,
+  `status` VARCHAR(50) COLLATE utf8mb4_unicode_ci DEFAULT 'รอดำเนินการ',
+  `created_at` TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+   `image_path` VARCHAR(255) DEFAULT NULL;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
